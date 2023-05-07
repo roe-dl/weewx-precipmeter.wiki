@@ -11,7 +11,7 @@ Element | Description
 [4]     | If this weather condition is precipitation this is the start timestamp of the precipitation. If the weather condition changes during precipitation in intensity or kind, this value is not the same as [0]. If this weather condition is no precipitation the value is `None`.
 [5]     | `intsum`, an internal value to calculate average intensity of precipitation
 [6]     | `dursum`, an internal value to calculate average intensity of precipitation
-[7]     | metar value of the weather condition
+[7]     | w'w' METAR value of the weather condition
 
 If you want to display this list within a skin, you can use the following code:
 ```
