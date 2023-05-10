@@ -1,4 +1,4 @@
-The observation type `history` (with prefix typically `ottHistory` or `thiesHistory`) provides a list of the weather reported within the last hour. This list is internally used to determine derived weather codes like 20 to 29 (means: some weather condition within the last hour but not now). It is provided as an observation type for debugging purposes especially.
+The observation type `history` (with prefix typically `ottHistory` or `thiesHistory`) provides a list of the weather conditions reported within the last hour. This list is internally used to determine derived weather codes like 20 to 29 (means: some weather condition within the last hour but not now). It is provided as an observation type for debugging purposes especially.
 
 Each element of the list is also a list, which contains of the following elements:
 
