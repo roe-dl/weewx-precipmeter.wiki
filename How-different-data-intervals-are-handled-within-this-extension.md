@@ -11,5 +11,5 @@ As the devices handled by this extension may provide data more frequent than LOO
 * rain intensity, snow intensity: arithmetic average
 * rain (absolute and accumulated): the last value arrived
 * present weather code (ww and w<sub>a</sub>w<sub>a</sub>): the maximum of the values arrived (readings that are in contrast to the readings immediately before and after are ignored)
-* MOR, radar reflecitivity factor: arithmetic average
+* meteorological optical range (MOR), radar reflecitivity factor: arithmetic average
 * counting values: the last value arrived
