@@ -9,9 +9,9 @@ Element | Description
 [2]     | ww value of the weather condition
 [3]     | w<sub>a</sub>w<sub>a</sub> value of the weather condition
 [4]     | If this weather condition is precipitation this is the start timestamp of the precipitation. If the weather condition changes during precipitation in intensity or kind, this value is not the same as [0]. If this weather condition is no precipitation the value is `None`.
-[5]     | `intsum`, an internal value to calculate average intensity of precipitation
-[6]     | `dursum`, an internal value to calculate average intensity of precipitation
-[7]     | w'w' METAR value of the weather condition
+[5]     | w'w' METAR value of the weather condition
+[6]     | `intsum`, an internal value to calculate average intensity of precipitation
+[7]     | `dursum`, an internal value to calculate average intensity of precipitation
 
 If you want to display this list within a skin, you can use the following code:
 ```
@@ -52,7 +52,7 @@ If you want to display this list within a skin, you can use the following code:
           $('%02d' % ii[3])
           <span style="position:relative;top:4px">$presentweather(wawa=$ii[3]).wmo_symbol(width=22)</span>
         </td>
-        <td>$ii[7]</td>
+        <td>$ii[5]</td>
         <td>$precipstart</td>
       </tr>
       #end for
