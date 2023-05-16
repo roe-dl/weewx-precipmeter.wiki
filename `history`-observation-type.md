@@ -12,6 +12,9 @@ Element | Description
 [5]     | w'w' METAR value of the weather condition
 [6]     | `intsum`, an internal value to calculate average intensity of precipitation
 [7]     | `dursum`, an internal value to calculate average intensity of precipitation
+[8]     | sum of rain rate readings 
+[9]     | count of rain rate readings
+[10]    | last value of accumulated or absolute rain
 
 If you want to display this list within a skin, you can use the following code:
 ```
