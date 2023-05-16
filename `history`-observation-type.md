@@ -10,11 +10,11 @@ Element | Description
 [3]     | w<sub>a</sub>w<sub>a</sub> value of the weather condition
 [4]     | If this weather condition is precipitation this is the start timestamp of the precipitation. If the weather condition changes during precipitation in intensity or kind, this value is not the same as [0]. If this weather condition is no precipitation the value is `None`.
 [5]     | w'w' METAR value of the weather condition
-[6]     | `intsum`, an internal value to calculate average intensity of precipitation
-[7]     | `dursum`, an internal value to calculate average intensity of precipitation
-[8]     | sum of rain rate readings 
-[9]     | count of rain rate readings
-[10]    | last value of accumulated or absolute rain
+[6]     | `intsum`, an internal value to calculate average intensity of precipitation during the precipitation period
+[7]     | `dursum`, an internal value to calculate average intensity of precipitation during the precipitation period
+[8]     | sum of rain rate readings during this weather condition
+[9]     | count of rain rate readings during this weather condition
+[10]    | last value of accumulated or absolute rain of this weather condition
 
 If you want to display this list within a skin, you can use the following code:
 ```
