@@ -151,22 +151,36 @@ Set `$binding` to the name of the database binding, `$day_delta` to the amount o
         <td colspan="4"></td>
       </tr>
       #end if
+      #set $history=$getVar('current.'+$prefix+'History').raw
+      #if $len($history)>0
+      #set $start=ValueHelper(ValueTuple($history[-1][0],'unix_epoch','group_time'),formatter=$station.formatter)
+      #set $precipstart=ValueHelper(ValueTuple($history[-1][4],'unix_epoch','group_time'),formatter=$station.formatter)
+      #set $duration=ValueHelper(ValueTuple($history[-1][1]-$history[-1][0],'second','group_deltatime'),formatter=$station.formatter)
+      #set $current_ww=ValueHelper(ValueTuple($history[-1][2],'byte','group_wmo_ww'),formatter=$station.formatter)
+      #set $current_wawa=ValueHelper(ValueTuple($history[-1][3],'byte','group_wmo_wawa'),formatter=$station.formatter)
+      #if $history[-1][9]>0
+      #set $current_rainRate=$history[-1][8]/$history[-1][9]
+      #else
+      #set $current_rainRate=None
+      #end if
+      #set $current_rainRate=ValueHelper(ValueTuple($current_rainRate,'mm_per_hour','group_rainrate'),formatter=$station.formatter)
       <tr>
         <td>noch andauernd</td>
-        <td>$current.presentweatherStart.format("%d.%m.%Y %H:%M")</td>
-        <td>$current.precipitationStart.format("%d.%m.%Y %H:%M",None_string="&mdash;")</td>
-        <td>$current.presentweatherTime.minute</td>
+        <td>$start.format("%d.%m.%Y %H:%M")</td>
+        <td>$precipstart.format("%d.%m.%Y %H:%M",None_string="&mdash;")</td>
+        <td>$duration.minute</td>
         <td>
-          $getVar('current.'+$prefix+'Ww').format("%02d",add_label=False)
-          <span style="position:relative;top:4px">$presentweather(ww=$getVar('current.'+$prefix+'Ww')).wmo_symbol(width="22")</span>
+          $current_ww.format("%02d",add_label=False)
+          <span style="position:relative;top:4px">$presentweather(ww=$current_ww).wmo_symbol(width="22")</span>
         </td>
         <td>
-          $getVar('current.'+$prefix+'Wawa').format("%02d",add_label=False)
-          <span style="position:relative;top:4px">$presentweather(wawa=$getVar('current.'+$prefix+'Wawa')).wmo_symbol(width="22")</span>
+          $current_wawa.format("%02d",add_label=False)
+          <span style="position:relative;top:4px">$presentweather(wawa=$current_wawa).wmo_symbol(width="22")</span>
         </td>
         <td>$getVar('current.'+$prefix+'METAR').raw</td>
-        <td>$getVar('current.'+$prefix+'RainRate').format("%.3f")</td>
+        <td>$current_rainRate.format("%.3f")</td>
       </tr>
+      #end if
     </table>
   </div>
 </div>
