@@ -1,4 +1,4 @@
-![grafik](https://github.com/roe-dl/weewx-precipmeter/assets/73126506/0b3e9f29-1176-4705-ae22-0eee3a67c52f)
+![grafik](https://github.com/roe-dl/weewx-precipmeter/assets/73126506/11fbedff-57b1-4368-9e75-8f5376fe6c30)
 
 ## Preface
 
