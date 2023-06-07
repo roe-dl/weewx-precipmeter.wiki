@@ -1,3 +1,7 @@
+
+![grafik](https://github.com/roe-dl/weewx-precipmeter/assets/73126506/ef6ed79a-f4c1-49c7-acd4-1d7e064055d0)
+
+
 ## Preface
 
 Besides providing the readings of the disdrometer as WeeWX observation types, the weather code, rain rate, and rain amount are stored to an additional thread specific database. While this database is different than WeeWX databases, you can configure WeeWX to read it and present its data in skins. This example explains how to do it.
