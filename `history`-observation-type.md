@@ -1,4 +1,8 @@
-The observation type `history` (with prefix typically `ottHistory` or `thiesHistory`) provides a list of the weather conditions reported within the last hour. This list is internally used to determine derived weather codes like 20 to 29 (means: some weather condition within the last hour but not now). It is provided as an observation type for debugging purposes especially.
+## What it is
+
+The observation type `history` (with prefix typically `ottHistory` or `thiesHistory`) provides a list of the weather conditions reported within the last hour. This list is internally used to determine derived weather codes like 20 to 29 (means: some weather condition within the last hour but not now). It is provided as an observation type for debugging purposes especially. But you can display it, too.
+
+## Data structure
 
 Each element of the list is also a list, which contains of the following elements:
 
@@ -16,7 +20,9 @@ Element | Description
 [9]     | count of rain rate readings during this weather condition
 [10]    | last value of accumulated or absolute rain of this weather condition
 
-If you want to display this list within a skin, you can use the following code:
+## How to display the history table?
+
+If you want to display this list within a skin, you can use the following WeeWX template snippet:
 ```
 #from weewx.units import ValueTuple, ValueHelper
 ...
@@ -63,3 +69,6 @@ If you want to display this list within a skin, you can use the following code:
     <p></p>
     #end if
 ```
+
+Example history table:
+![image](https://github.com/roe-dl/weewx-precipmeter/assets/73126506/50d95775-07d1-43fc-8568-81511e048368)
