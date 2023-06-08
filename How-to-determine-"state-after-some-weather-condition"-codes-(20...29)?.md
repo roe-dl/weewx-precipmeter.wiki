@@ -2,7 +2,7 @@ Disdrometers report the weather condition at the time of measurement. They do no
 
 ## Algorithm
 
-The extension maintains a list of readings of the last hour. Every time a new data telegram arrives, the list is updated and then processed. 
+Each device thread maintains a list of readings of the last hour. Every time a new data telegram arrives, the list is updated and then processed. 
 * If the weather condition changed (different code) a new element is appended to the list. 
 * If the weather condition persists (same code as before) the last element is updated.
 * If the weather condition of the first element of the list **ended** more than one hour ago, this element is removed from the list.
