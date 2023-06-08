@@ -8,3 +8,12 @@ Each device thread maintains a list of readings of the last hour. Every time a n
 * If the weather condition of the first element of the list **ended** more than one hour ago, this element is removed from the list.
 
 After that the overall duration of each weather condition (this time independently of intensity) is calculated. The total duration of precipitation is calculated as well.
+
+The derived weather condition code then is:
+* if the device actually reports precipitation or the precipitation ended more than one hour ago, the code the device sended
+* if the device actually reports no precipition and the precipitation within the last hour
+  * was heavy and lasted for at least 150 seconds or
+  * was moderate and lasted for at least 300 seconds or
+  * was light and lasted for at least 450 seconds
+  then a code in the range of 20 to 29
+* otherwise 00
