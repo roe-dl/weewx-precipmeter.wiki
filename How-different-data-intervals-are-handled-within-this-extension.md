@@ -4,9 +4,9 @@ The general working principle of WeeWX is as follows: The WeeWX core schedules *
 
 WeeWX then accumulates all LOOP events during the *archive interval* and calculates the values to be stored in database by the accumulator rules defined in `weewx.conf` or by defaults.
 
-## Internal Accumulators
+## PrecipMeter extension internal Accumulators
 
-As the devices handled by this extension may provide data more frequent than LOOP events occur, the readings are cached by the thread that handles the connection to the device. When the LOOP event asks the PrecipMeter extension for data, the cached values are read and accumulated to get a single value for each observation type. So this is some kind of pre-accumulation before the accumulation of WeeWX, which is done as follows:
+As the devices handled by this extension may provide data more frequent than LOOP events occur, the readings are cached by the thread that handles the connection to the device. When the LOOP event asks the PrecipMeter extension for data, the cached values are read and accumulated to get a single value for each observation type. So this is some kind of pre-accumulation, which is done as follows:
 
 * rain intensity, snow intensity: arithmetic average
 * rain (absolute and accumulated): the last value arrived
