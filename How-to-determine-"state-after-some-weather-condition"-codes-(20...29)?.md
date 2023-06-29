@@ -33,6 +33,16 @@ past weather condition ww | description | resulting code ww
 41,42,43,44,45,46,47,48,49 | fog | 28
 95,96,97,98,99 | thunderstorm | 29
 
+past weather condition w<sub>a</sub>w<sub>a</sub> | description | resulting code w<sub>a</sub>w<sub>a</sub>
+--------------------------------------------------|-------------|-------------------------------------------
+30,31,32,33,34,35 | fog, mist | 20
+40,41,42 | precipitation | 21
+50,51,52,53,57,58 | drizzle | 22
+60,61,62,63,67,68,43,44 | rain | 23
+70,71,72,73,74,75,76,45,46 | snow | 24
+54,55,56,64,65,66,47,48 | freezing precipitation | 25
+90,91,92,93,94,95,96 | thunderstorm | 26
+
 ## Rules adopted by the German Weather Service DWD
 
 The German Weather Service DWD provides a table in their version of the BUFR specification showing the connection between the raw disdrometer readings and the 20 to 29 codes.
