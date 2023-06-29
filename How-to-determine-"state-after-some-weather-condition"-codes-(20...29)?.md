@@ -18,6 +18,18 @@ The derived weather condition code then is:
   then a code in the range of 20 to 29
 * otherwise 00
 
+## Rules adopted by the German Weather Service DWD
+
+raw reading sent by the disdrometer during the last hour  but not now | description | w<sub>a</sub>w<sub>a</sub> | BUFR 0 20 003
+---------------------------------------------------------|-------------|----------------------------|---------------
+ww 17, 95 to 99, w<sub>a</sub>w<sub>a</sub> 90 to 96     | thunderstorm | 26 | 126
+ww 57, 57, 66, 67, w<sub>a</sub>w<sub>a</sub> 54 to 156, 64 to 66 | freezing rain or freezing drizzle | 25 | 125
+ww 68 to 75, 78, 79, 83 to 86, 93, 94, w<sub>a</sub>w<sub>a</sub> 67, 68, 70 bis 76, 78, 85 to 87 | snow, sleet | 24 | 124
+ww 58 to 65, 80 to 82, 91, 92, w<sub>a</sub>w<sub>a</sub> 57, 58, 60 to 63, 81 bis 84 | rain | 23 | 123
+ww 50 to 55, 77, w<sub>a</sub>w<sub>a</sub> 50 to 53, 77 | drizzle | 22 | 122
+ww 87 to 90, w<sub>a</sub>w<sub>a</sub> 40 to 48, 80, 89 | precipitation | 21 | 121
+ww 41 to 49, w<sub>a</sub>w<sub>a</sub> 30 to 35 | fog | 20 | 120
+
 ## References
 
 * Deutscher Wetterdienst: [Vorschriften und Betriebsunterlagen Nr. 2 (VuB2). Wetterschlüsselhandbuch. Binäre Schlüssel (BUFR).](https://www.dwd.de/DE/leistungen/pbfb_verlag_vub/pdf_einzelbaende/vub_2_binaer_barrierefrei.pdf?__blob=publicationFile&v=4) 7. Ausgabe. Offenbach am Main, April 2022. page 259
