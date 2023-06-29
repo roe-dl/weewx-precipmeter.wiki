@@ -2,6 +2,8 @@ Disdrometers report the weather condition at the time of measurement. They do no
 
 ## Algorithm
 
+### Caching the readings of the last hour
+
 Each device thread maintains a list of readings of the last hour. Every time a new data telegram arrives, the list is updated and then processed. 
 * If the weather condition changed (different code) a new element is appended to the list. 
 * If the weather condition persists (same code as before) the last element is updated.
@@ -9,14 +11,19 @@ Each device thread maintains a list of readings of the last hour. Every time a n
 
 After that the overall duration of each weather condition (this time independently of intensity) is calculated. The total duration of precipitation is calculated as well.
 
+### Condition
+
 The derived weather condition code then is:
-* if the device actually reports precipitation or the precipitation ended more than one hour ago, the code the device sended
+* if the device actually reports precipitation or the precipitation ended more than one hour ago, the code the device sent
 * if the device actually reports no precipition and the precipitation within the last hour
   * was heavy and lasted for at least 150 seconds or
   * was moderate and lasted for at least 300 seconds or
   * was light and lasted for at least 450 seconds
+
   then a code in the range of 20 to 29
 * otherwise 00
+
+### Resulting codes
 
 If the condition to report a code of 20 to 29 is met, the following tables are used to get the code:
 
