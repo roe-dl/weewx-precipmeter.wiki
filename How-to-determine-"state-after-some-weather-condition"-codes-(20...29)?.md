@@ -63,7 +63,7 @@ They state that they use the highest value found within the last hour to look up
 raw reading sent by the disdrometer during the last hour  but not now | description | w<sub>a</sub>w<sub>a</sub> | BUFR 0&nbsp;20&nbsp;003
 ---------------------------------------------------------|-------------|----------------------------|---------------
 ww 17, 95 to 99, w<sub>a</sub>w<sub>a</sub> 90 to 96     | thunderstorm | 26 | 126
-ww 57, 58, 66, 67, w<sub>a</sub>w<sub>a</sub> 54 to 56, 64 to 66 | freezing rain or freezing drizzle | 25 | 125
+ww 56, 57, 66, 67, w<sub>a</sub>w<sub>a</sub> 54 to 56, 64 to 66 | freezing rain or freezing drizzle | 25 | 125
 ww 68 to 75, 78, 79, 83 to 86, 93, 94, w<sub>a</sub>w<sub>a</sub> 67, 68, 70 bis 76, 78, 85 to 87 | snow, sleet | 24 | 124
 ww 58 to 65, 80 to 82, 91, 92, w<sub>a</sub>w<sub>a</sub> 57, 58, 60 to 63, 81 bis 84 | rain | 23 | 123
 ww 50 to 55, 77, w<sub>a</sub>w<sub>a</sub> 50 to 53, 77 | drizzle | 22 | 122
