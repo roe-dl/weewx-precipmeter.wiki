@@ -20,6 +20,8 @@ The derived weather condition code then is:
 
 If the condition to report a code of 20 to 29 is met, the following tables are used to get the code:
 
+For ww code table 4677:
+
 past weather condition ww | description | resulting code ww
 --------------------------|-------------|-------------
 50,51,52,53,54,55,58,59 | drizzle | 20
@@ -32,6 +34,8 @@ past weather condition ww | description | resulting code ww
 87,88,89,90 | hail shower | 27
 41,42,43,44,45,46,47,48,49 | fog | 28
 95,96,97,98,99 | thunderstorm | 29
+
+For w<sub>a</sub>w<sub>a</sub> code table 4680:
 
 past weather condition w<sub>a</sub>w<sub>a</sub> | description | resulting code w<sub>a</sub>w<sub>a</sub>
 --------------------------------------------------|-------------|-------------------------------------------
