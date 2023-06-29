@@ -20,7 +20,7 @@ The derived weather condition code then is:
 
 ## Rules adopted by the German Weather Service DWD
 
-raw reading sent by the disdrometer during the last hour  but not now | description | w<sub>a</sub>w<sub>a</sub> | BUFR 0 20 003
+raw reading sent by the disdrometer during the last hour  but not now | description | w<sub>a</sub>w<sub>a</sub> | BUFR 0&nbsp;20&nbsp;003
 ---------------------------------------------------------|-------------|----------------------------|---------------
 ww 17, 95 to 99, w<sub>a</sub>w<sub>a</sub> 90 to 96     | thunderstorm | 26 | 126
 ww 57, 57, 66, 67, w<sub>a</sub>w<sub>a</sub> 54 to 56, 64 to 66 | freezing rain or freezing drizzle | 25 | 125
