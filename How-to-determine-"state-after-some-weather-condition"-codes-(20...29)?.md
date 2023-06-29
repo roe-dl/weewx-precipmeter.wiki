@@ -18,6 +18,21 @@ The derived weather condition code then is:
   then a code in the range of 20 to 29
 * otherwise 00
 
+If the condition to report a code of 20 to 29 is met, the following tables are used to get the code:
+
+past weather condition ww | description | resulting code ww
+--------------------------|-------------|-------------
+50,51,52,53,54,55,58,59 | drizzle | 20
+60,61,62,63,64,65 | rain | 21 
+70,71,72,73,74,75 | snow | 22
+68,69 | rain and snow | 23
+56,57,66,67 | freezing rain or freezing drizzle | 24
+80,81,82 | rain shower | 25
+85,86 | snow shower | 26
+87,88,89,90 | hail shower | 27
+41,42,43,44,45,46,47,48,49 | fog | 28
+95,96,97,98,99 | thunderstorm | 29
+
 ## Rules adopted by the German Weather Service DWD
 
 The German Weather Service DWD provides a table in their version of the BUFR specification showing the connection between the raw disdrometer readings and the 20 to 29 codes.
