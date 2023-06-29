@@ -20,7 +20,7 @@ The derived weather condition code then is:
 
 ## Rules adopted by the German Weather Service DWD
 
-The German Weather Service DWD provides a table in their version of the BUFR specification showing the connection between the raw disdrometer readings an the 20 to 29 codes.
+The German Weather Service DWD provides a table in their version of the BUFR specification showing the connection between the raw disdrometer readings and the 20 to 29 codes.
 
 They state that they use the highest value found within the last hour to look up in this table, irrespective of the duration of the respective weather condition.
 
