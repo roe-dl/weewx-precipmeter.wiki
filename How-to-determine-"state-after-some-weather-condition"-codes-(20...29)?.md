@@ -1,4 +1,4 @@
-Disdrometers report the weather condition at the time of measurement. They do not care about past weather. On the other hand, the WMO tables 4677 and 4680 include codes about weather conditions that occured within the last hour but not at the time of measurement. So there is some postprocessing required within this extension to get those codes.
+Disdrometers report the weather condition at the time of measurement. They do not care about past weather. On the other hand, the WMO tables 4677 and 4680 include codes about weather conditions that occured within the last hour but not at the time of measurement. So there is some postprocessing required within this extension to get those codes. The official weather services do so as well.
 
 ## Algorithm
 
@@ -17,3 +17,7 @@ The derived weather condition code then is:
   * was light and lasted for at least 450 seconds
   then a code in the range of 20 to 29
 * otherwise 00
+
+## References
+
+* Deutscher Wetterdienst: [Vorschriften und Betriebsunterlagen Nr. 2 (VuB2). Wetterschlüsselhandbuch. Binäre Schlüssel (BUFR).](https://www.dwd.de/DE/leistungen/pbfb_verlag_vub/pdf_einzelbaende/vub_2_binaer_barrierefrei.pdf?__blob=publicationFile&v=4) 7. Ausgabe. Offenbach am Main, April 2022. page 259
