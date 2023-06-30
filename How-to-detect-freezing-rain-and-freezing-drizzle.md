@@ -1,6 +1,6 @@
 ## Preface
 
-Freezing precipitation is a very dangerous weather situation. I can cause major accidents, especially in traffic. So it is important to know about it. A disdrometer cannot detect freezing rain as it is still rain what passes the detecting area of the device. 
+Freezing precipitation is a very dangerous weather situation. It can cause major accidents, especially in traffic. So it is important to know about it. A disdrometer cannot detect freezing rain as it is still rain what passes the detecting area of the device. 
 
 ## Hardware
 
