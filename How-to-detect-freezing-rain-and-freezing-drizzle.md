@@ -1,3 +1,13 @@
+<img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Bild_111_-_Schleudergefahr%2C_StVO_DDR_1977.svg" width="100px" alt="Traffic sign Schleudergefahr" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/weathericons/freezingrain.svg" width="100px" alt="freezing rain" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/weathericons/freezingrain2.svg" width="100px" alt="freezing rain" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/wawa-colored/wmo4680_wawa54.svg" width="60px" alt="light freezing drizzle" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/wawa-colored/wmo4680_wawa55.svg" width="60px" alt="moderate freezing drizzle" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/wawa-colored/wmo4680_wawa56.svg" width="60px" alt="heavy freezing drizzle" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/wawa-colored/wmo4680_wawa64.svg" width="60px" alt="light freezing rain" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/wawa-colored/wmo4680_wawa65.svg" width="60px" alt="moderate freezing rain" />
+<img src="https://raw.githubusercontent.com/roe-dl/weathericons/master/wawa-colored/wmo4680_wawa66.svg" width="60px" alt="heavy freezing rain" />
+
 ## Preface
 
 Freezing precipitation is a very dangerous weather situation. It can cause major accidents, especially in traffic. So it is important to know about it. A disdrometer cannot detect freezing rain as it is still rain what passes the detecting area of the device. 
@@ -11,3 +21,7 @@ Such devices are very expensive, and even the governmental weather services do n
 ## Software
 
 The means to detect freezing precipitation is to put the readings of different observation types together to get an estimate if the rain is freezing or not.
+
+## References
+
+* Wikimedia Commons: [Traffic sign Schleudergefahr](https://commons.wikimedia.org/wiki/File:Bild_111_-_Schleudergefahr,_StVO_DDR_1977.svg?uselang=de)
