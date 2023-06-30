@@ -28,6 +28,15 @@ This extension implements a rule called "frost indicator", defined by the German
 
 The following table is processed top-down. The first rule that is met wins.
 
+air temp 2m | air temp 5cm | soil temp 5cm | frost indicator
+------------|--------------|---------------|----------------
+&lt;0°C    |    &lt;0°C      |     any       |     ON
+any     |     any      |    &lt;-0,5°C    |     ON
+other   |    other     |     other     |     OFF
+n/a   |    &ge;0°C     |   n/a     |   n/a
+&ge;0°C    |   n/a    |   n/a     |   n/a
+n/a   |   n/a    |   n/a     |   n/a
+
 ## References
 
 * Wikimedia Commons: [Traffic sign Schleudergefahr](https://commons.wikimedia.org/wiki/File:Bild_111_-_Schleudergefahr,_StVO_DDR_1977.svg?uselang=de)
