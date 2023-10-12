@@ -14,6 +14,6 @@ The following checks are performed:
 
 * Short period of different precipitation intensity level check
 
-  To prevent sending lots of alternating weather codes, that differ in intensity level only, a short period of different intensity level between periods of the same intensity level are added together.
+  To prevent sending lots of alternating weather codes, that differ in intensity level only, a short period of different intensity level between periods of the same intensity level are added together. The same applies for a short period of rain or drizzle between periods of rain-and-drizzle codes.
 
   The `error_limit` option again says what is considered "short".
